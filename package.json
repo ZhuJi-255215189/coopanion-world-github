@@ -45,10 +45,7 @@
     "describe": "describe.json",
     "webUiClient": "webui/client.js",
     "webUiStyle": "webui/style.css",
-    "tags": [
-      "network",
-      "github"
-    ],
+    "tags": ["internet", "apps", "coopanion"],
     "locales": {
       "zh": {
         "displayName": "GitHub",
