@@ -1,0 +1,76 @@
+/* 「GitHub · 监视」面板：只补这张卡自己的排版，配色一律用宿主变量。 */
+
+.gh-items {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.gh-item {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 10px;
+  padding: 9px 0;
+  border-top: 1px solid var(--line);
+}
+
+.gh-item:first-child {
+  border-top: 0;
+  padding-top: 2px;
+}
+
+.gh-when {
+  padding-top: 1px;
+  color: var(--ink-soft);
+  font: 11.5px/1.4 ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.gh-text {
+  font-size: var(--text-detail);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.gh-detail {
+  margin-top: 3px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.gh-link {
+  display: inline-block;
+  margin-top: 3px;
+  color: var(--accent);
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.gh-link:hover {
+  text-decoration: underline;
+}
+
+.gh-note {
+  margin: 6px 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.gh-tokenrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.gh-tokenrow .field {
+  flex: 1 1 240px;
+  min-width: 200px;
+}
+
+.gh-lamp {
+  display: inline-flex;
+}

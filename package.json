@@ -1,0 +1,63 @@
+{
+  "name": "coopanion-world-github",
+  "version": "0.2.0",
+  "description": "Coopanion World：让桌宠读你的 GitHub 动态和反馈（提交、PR、issue、release、评论、review、@、星标），定时用她自己的口吻向你汇报；也能把本地文件或整个项目传到你的仓库，先给计划、确认后才写。",
+  "type": "module",
+  "main": "./src/index.ts",
+  "files": [
+    "src",
+    "webui",
+    "describe.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "cortico-world",
+    "cortico",
+    "coopanion",
+    "companion",
+    "github",
+    "notifications",
+    "upload"
+  ],
+  "author": "ZhuJi-255215189",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZhuJi-255215189/coopanion-world-github.git"
+  },
+  "homepage": "https://github.com/ZhuJi-255215189/coopanion-world-github#readme",
+  "bugs": {
+    "url": "https://github.com/ZhuJi-255215189/coopanion-world-github/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/digest.test.mjs test/state.test.mjs test/config.test.mjs test/upload.test.mjs test/describe.test.mjs",
+    "smoke": "node --experimental-strip-types scripts/smoke.mjs"
+  },
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "displayName": "GitHub",
+    "describe": "describe.json",
+    "webUiClient": "webui/client.js",
+    "webUiStyle": "webui/style.css",
+    "tags": [
+      "network",
+      "github"
+    ],
+    "locales": {
+      "zh": {
+        "displayName": "GitHub",
+        "description": "让桌宠看着你的 GitHub：自己的提交、PR、issue、release，别人给的评论、review、@、指派、星标和 fork。背景里定时看，有新东西就用她自己的话告诉你；也可以随时问她「我 GitHub 最近怎么样」。\n\n读取是只读的；**上传是唯一的写操作**——把本地文件或整个项目传到你的仓库，先给计划（文件数、大小、公开/私有、会覆盖什么），你确认后才写，仓库默认私有。\n\n没有 Token 也能用，但只看得到公开动态和仓库计数；想要通知、@ 和私有仓库，在 World 页签的 Token 卡片里贴一个 Token（`GITHUB_TOKEN`）。上传需要 Token 带写权限。"
+      },
+      "en": {
+        "displayName": "GitHub",
+        "description": "Lets the pet watch your GitHub: your commits, PRs, issues and releases, plus the comments, reviews, mentions, assignments, stars and forks you get. It checks in the background and tells you in its own voice when something new lands; you can also just ask how your GitHub is doing.\n\nReading is read-only; **uploading is the only write**: local files or a whole project go to your repository after she shows you a plan (file count, size, public/private, what would be overwritten) and you confirm. Repositories default to private.\n\nWorks without a token, but only sees public activity and repository counts. For notifications, mentions and private repositories, paste a token in the Token card on the World tab (`GITHUB_TOKEN`). Uploads need a token with write access."
+      }
+    }
+  }
+}
